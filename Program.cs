@@ -1,7 +1,9 @@
 using CasaDelSoul.Api.Data;
+using CasaDelSoul.Api.Options;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.EnsureRuntimeSecrets();
 
 // Add services to the container
 builder.Services.AddControllers();
